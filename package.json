@@ -1,0 +1,32 @@
+{
+  "name": "flow-mcp",
+  "version": "1.0.0",
+  "description": "MCP server that turns a written story into a finished, character-consistent cinematic film using Google Flow. Bring your own Google account; no API keys.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "flow-mcp": "src/index.js"
+  },
+  "files": [
+    "src/"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "google-flow",
+    "video-generation",
+    "playwright",
+    "ai-film"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.9.0",
+    "playwright": "^1.61.1"
+  }
+}

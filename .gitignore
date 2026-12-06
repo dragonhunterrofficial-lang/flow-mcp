@@ -1,0 +1,32 @@
+# Session and machine state — NEVER ship these
+output/
+.flow-firefox-profile/
+.flow-fresh-profile/
+*.sqlite
+*.sqlite-*
+cookies.json
+logins.json
+key4.db
+key3.db
+prefs.js
+cert9.db
+sessionstore*
+storage/
+*.pem
+*.key
+.env
+.env.*
+
+# Dependencies and build noise
+node_modules/
+package-lock.json
+
+# Dev debris: one-off probes, batch runners, debug scripts, scratch data.
+# Only src/ and tests/ are real source, so ignore everything JS at the root.
+/*.js
+/*.mjs
+/*.cjs
+/*.json
+!/package.json
+/*.json5
+dist/
